@@ -1,0 +1,9 @@
+{
+  "appId": "com.sam.myweek",
+  "appName": "My Week",
+  "webDir": "www",
+  "android": { "backgroundColor": "#101218" },
+  "plugins": {
+    "LocalNotifications": { "iconColor": "#ff6b86" }
+  }
+}
